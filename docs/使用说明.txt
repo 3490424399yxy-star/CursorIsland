@@ -1,0 +1,146 @@
+﻿光标岛 1.3  ·  Windows x64
+
+下载并双击「光标岛.exe」即可打开。应用使用本机的 Microsoft Edge WebView2 运行时，无需安装浏览器扩展。
+
+窗口操作
+右上角「－」将窗口最小化到任务栏，点任务栏图标可重新显示。「□」切换最大化和还原。「×」关闭应用，已经应用的皮肤和大小继续生效。可用 Ctrl+M 最小化，Ctrl+W 或 Alt+F4 关闭。
+
+挑选皮肤
+默认显示 https://sweezy-cursors.com/top-cursors/?page=2 。榜单会随网站更新，部分名称保留原文。点击右上角刷新按钮可手动更新。输入英文关键词或单款 Sweezy 皮肤链接后按回车。预览区右下角的半黑圆形按钮可切换浅色或深色底板，便于检查亮色和暗色指针。点爱心可收藏，点击右侧下载图标可仅保存皮肤。
+「下载并试用」会把配对光标保存到「已下载」。在右上方预览区移动鼠标，再移到「试试链接」上，分别查看两种指针。预览为缩放模拟，实际大小由 Windows 决定。
+
+调整指针大小
+在右侧「系统指针大小」拖动滑块，可在 16 至 128 px 间按 1 px 调整。点减号或加号可每次调节 4 px。点「默认大小」将滑块设为 32 px。预览区会短暂展示近似尺寸，试用时鼠标也会跟随所选尺寸变化。
+「仅改大小」保留正在用的皮肤。「应用到系统」同时应用选中的皮肤和尺寸。已启用的皮肤也可直接点「应用新大小」。Windows 全局指针大小会影响文本、等待、调整窗口大小等指针的尺寸。数值为基准大小，实际大小还受显示缩放和皮肤留白影响。
+
+应用与还原
+只有「应用到系统」会启用皮肤。它更新当前用户的普通选择及链接选择，其余指针的图案保持原样。某些游戏或网页会使用自己的指针。退出光标岛后设置仍保留。
+点击左下角「还原系统指针」会恢复首次应用前保存的两个指针和大小。只调整过大小时，仅恢复大小。连续更换多套皮肤后，仍恢复到首次使用前的状态。若在其他应用中另改过这两个指针，还原会覆盖后来所作的更改。
+
+本地导入
+选择 Sweezy 的 Complete Pack ZIP，或同时选中一对 .ani / .cur 原文件。程序识别官方文件名中的 --cursor-- 和 --pointer--。单独导入时，未提供的一项沿用备份中的原指针。仅支持单套配对包，不执行安装脚本或打开压缩包内的网址。
+
+数据
+应用数据位于 %LOCALAPPDATA%\CursorIsland 。Library 保存光标，Cache 保存榜单和预览图，original.json 保存还原记录。要移除应用，请先还原指针，再关闭程序，删除快捷方式、程序及数据目录。正在使用皮肤时请保留 Library 和还原记录。
+
+这是独立制作的个人工具，尚未进行代码签名。光标及预览图来自 Sweezy Cursors，按原站授权供个人使用。分享皮肤请使用右侧的原站链接。网站结构变动可能影响在线功能，已下载文件可离线使用。
+
+
+Microsoft WebView2 SDK 1.0.4402.50
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+   * Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+   * Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer
+in the documentation and/or other materials provided with the
+distribution.
+   * The name of Microsoft Corporation, or the names of its contributors 
+may not be used to endorse or promote products derived from this
+software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+NOTICES AND INFORMATION
+Do Not Translate or Localize
+
+This software incorporates material from third parties. Microsoft makes certain
+open source code available at https://3rdpartysource.microsoft.com, or you may
+send a check or money order for US $5.00, including the product name, the open
+source component name, and version number, to:
+
+Source Code Compliance Team
+Microsoft Corporation
+One Microsoft Way
+Redmond, WA 98052
+USA
+
+Notwithstanding any other terms, you may reverse engineer this software to the
+extent required to debug changes to any libraries licensed under the GNU Lesser
+General Public License.
+
+----------------------------------------------------------------
+
+Antlr3.Runtime 3.5.2-rc1 - BSD 3-Clause
+
+[The "BSD license"]
+Copyright (c) 2011 The ANTLR Project
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+
+ 1. Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+ 2. Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in the
+    documentation and/or other materials provided with the distribution.
+ 3. Neither the name of the copyright holder nor the names of its
+    contributors may be used to endorse or promote products derived from
+    this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR
+IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+---------------------------------------------------------
+
+---------------------------------------------------------
+
+StringTemplate4 4.0.9-rc1 - BSD 3-Clause
+
+[The "BSD license"]
+Copyright (c) 2011 The ANTLR Project
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+
+ 1. Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+ 2. Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in the
+    documentation and/or other materials provided with the distribution.
+ 3. Neither the name of the copyright holder nor the names of its
+    contributors may be used to endorse or promote products derived from
+    this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR
+IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+---------------------------------------------------------
+
+
+
+
+

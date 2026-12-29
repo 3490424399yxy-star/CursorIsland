@@ -1,0 +1,15 @@
+/outputs/
+/src/index.html
+/src/QA.exe
+/src/sandbox/
+*.log
+*.tmp
+*.user
+.vs/
+**/Browser/
+**/Cache/
+**/Library/
+*.cur
+*.ani
+original.json
+favorites.json

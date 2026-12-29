@@ -1,0 +1,28 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data: https://cache.island.local https://cdn.sweezy-cursors.com"><title>光标岛</title>
+<style>/*CSS*/</style></head><body>
+<aside>
+<div class="brand drag"><svg id="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="45" height="45">
+<defs><linearGradient id="a" x1=".1" y1="0" x2=".8" y2="1"><stop stop-color="#77ecff"/><stop offset=".49" stop-color="#1887ff"/><stop offset="1" stop-color="#5841dd"/></linearGradient><linearGradient id="b" x2=".3" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#b3dcff"/></linearGradient></defs><rect x="1" y="1" width="62" height="62" rx="17" fill="url(#a)" stroke="#fff" stroke-opacity=".74" stroke-width="1.8"/>
+<path d="M2 42Q23 62 63 21V45Q63 63 45 63H19Q2 63 2 46Z" fill="#99dfff" opacity=".27"/>
+<path d="M15 13L51 33Q54 35 50 36L36 39L29 52Q27 55 26 51Z" fill="#1844ba" opacity=".48" transform="translate(0 3)"/>
+<path d="M15 12L51 32Q54 34 50 35L35 38L29 51Q27 54 26 50Z" fill="url(#b)" stroke="white" stroke-width="2.3" stroke-linejoin="round"/><path d="M15 12L35 38L27 52Z" fill="white"/>
+<path d="M45 8Q46 15 52 16Q46 17 45 24Q44 17 38 16Q44 15 45 8" fill="white"/></svg>
+<div>光标岛</div></div>
+<div class="navtitle">探索</div><nav id="explore"></nav>
+<div class="navtitle">我的图库</div><nav id="mine"></nav>
+<div class="bottom"><div class="status" id="status"></div><button class="reset" id="reset" data-do="restore"></button></div>
+</aside>
+<main><header class="drag"><h1>热门榜单</h1><form class="search"><span id="loupe"></span><input maxlength="250" type="search" placeholder="搜索或粘贴皮肤链接" title="输入英文关键词或 Sweezy 皮肤链接，按回车" autocomplete="off"></form><button class="circle" data-do="refresh" title="刷新" id="refresh"></button></header>
+<div class="tools"></div><div id="scroll"><div class="grid"></div></div><footer></footer></main>
+<section>
+<div class="previewhead drag">
+ <span>皮肤预览</span><button id="favToggle" data-do="fav" title="收藏" hidden></button>
+ <div class="windowButtons" role="group" aria-label="窗口控制">
+  <button data-do="min" title="最小化到任务栏 (Ctrl+M)" aria-label="最小化到任务栏"><svg viewBox="0 0 20 20"><path d="M3 10h14"/></svg></button>
+  <button data-do="max" title="最大化" aria-label="最大化"><svg viewBox="0 0 20 20"><rect x="3.5" y="3.5" width="13" height="13" rx="1.5"/></svg></button>
+  <button data-do="close" title="关闭光标岛 (Alt+F4)" aria-label="关闭光标岛"><svg viewBox="0 0 20 20"><path d="M4 4l12 12M16 4 4 16"/></svg></button>
+ </div>
+</div>
+<div class="inspector"></div></section>
+<div id="toast" hidden></div><div id="sizer"></div>
+<script>/*JS*/</script></body></html>
